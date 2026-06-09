@@ -11,19 +11,37 @@ a{
     border-width: 4px;
     border-color: black;
     border-collapse: collapse;
+    text-decoration: none;
+    justify-content: center;
+    text-align: center;
+    align-content: center;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    background-color:rgb(176, 117, 80)
 }
 
 .formulario{
     width: 450px;
-    height: 550px;
-    background-color: rgb(189, 189, 189);
+    height: 350px;
+    background-color: rgb(227, 226, 226);
+    padding: 15px;
+    margin-top: 50px;
 }
 
 .etiqueta{
-    margin-top: 35px;
-    margin-left: 15px;
+    margin-top: 15px;
+    margin-left: px;
+    margin-bottom: 20px;
     display: flex;
     flex-direction: column;
+    border-left: 5px;
+    border-style: solid;
+    border-color: blue;
+    border-bottom: 0px;
+    border-right: 0px;
+    border-top: 0px;
+    height: 35px;
+    background-color: aliceblue;
 }
 
 .datos{
@@ -31,3 +49,21 @@ a{
     flex-direction: column;
 }
 
+label{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+input{
+    width: 85%;
+    height: 30px;
+}
+
+.boton{
+    width: 100px;
+    margin-top: 60px;
+    margin-left: auto;
+    background-color: rgb(24, 106, 178);
+    border-style:solid;
+    color: white;
+}
